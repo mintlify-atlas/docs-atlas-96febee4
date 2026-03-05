@@ -1,0 +1,128 @@
+{
+  "projectType": "saas",
+  "projectName": "Finavex",
+  "projectDescription": "Smart personal finance management application for tracking expenses, setting savings goals, and making informed financial decisions.",
+  "theme": "almond",
+  "primaryColor": "#94cb04",
+  "lightColor": "#545454",
+  "darkColor": null,
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "architecture"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/transactions",
+              "features/savings-plans",
+              "features/budgets",
+              "features/financial-reports",
+              "features/ai-insights"
+            ]
+          },
+          {
+            "group": "User Guide",
+            "pages": [
+              "guides/registration",
+              "guides/managing-transactions",
+              "guides/setting-goals",
+              "guides/viewing-reports"
+            ]
+          },
+          {
+            "group": "Development",
+            "pages": [
+              "development/setup",
+              "development/frontend",
+              "development/backend",
+              "development/database"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Authentication",
+            "pages": [
+              "api/auth/register",
+              "api/auth/login",
+              "api/auth/password-recovery"
+            ]
+          },
+          {
+            "group": "Transactions",
+            "pages": [
+              "api/transactions/create-expense",
+              "api/transactions/create-income",
+              "api/transactions/get-movements",
+              "api/transactions/monthly-summary"
+            ]
+          },
+          {
+            "group": "Savings",
+            "pages": [
+              "api/savings/create-plan",
+              "api/savings/add-to-plan",
+              "api/savings/get-plans",
+              "api/savings/get-total"
+            ]
+          },
+          {
+            "group": "Balance",
+            "pages": [
+              "api/balance/get-current"
+            ]
+          },
+          {
+            "group": "AI Services",
+            "pages": [
+              "api/ai/get-insights",
+              "api/ai/financial-analysis"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Income and expense tracking with detailed notes",
+    "Savings plans with goal tracking and progress monitoring",
+    "Real-time balance updates and financial overview",
+    "Monthly expense and income summaries",
+    "AI-powered financial insights and recommendations",
+    "Secure authentication with JWT tokens",
+    "Password recovery via email",
+    "User profile management",
+    "Transaction history with filtering",
+    "Financial reporting and analytics"
+  ],
+  "publicApiSurface": [
+    "POST /api/auth/register - User registration",
+    "POST /api/auth/login - User authentication",
+    "POST /api/auth/password/send-code - Send password recovery code",
+    "POST /api/auth/password/recover - Reset password",
+    "POST /api/transactions/expense - Create expense transaction",
+    "POST /api/transactions/income - Create income transaction",
+    "GET /api/transactions/movements - Get transaction history",
+    "GET /api/transactions/expenses/monthly-total - Get monthly expense total",
+    "GET /api/transactions/income/monthly-total - Get monthly income total",
+    "POST /api/savings/plan - Create savings plan",
+    "POST /api/savings/add - Add money to savings plan",
+    "GET /api/savings/plans - Get user's savings plans",
+    "GET /api/savings/total - Get total savings",
+    "GET /api/balance/current - Get current balance",
+    "POST /api/ai/insights - Get AI financial insights",
+    "GET /api/ai/analysis - Get financial analysis"
+  ]
+}
